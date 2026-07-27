@@ -35,7 +35,7 @@ adapter:
   gate_logit_scale: 5.0
   gate_logit_bias: -2.5
   # A moderate physical residual; critic_effect_scale only normalizes critic features.
-  injection_scale: 3e-2
+  injection_scale: 6e-2
   critic_effect_scale: 100.0
   l2_coef: 1e-2
   gate_l1_coef: 2e-2
