@@ -5,7 +5,7 @@ defaults:
 name: robomimic_can_dsrl_transformer_${now:%Y-%m-%d}_${now:%H-%M-%S}_${seed}
 
 # Evaluated at 0.125 success on Can with 200 finished episodes.
-base_policy_path: /home/mlo/dsrl/dppo/log/robomimic-pretrain/can_pre_diffusion_transformer_ta4_td20_emb128/2026-07-13_09-44-28_42/checkpoint/state_60.pt
+base_policy_path: ./dppo/log/robomimic-pretrain/can_pre_diffusion_transformer_ta4_td20_emb128/2026-07-13_09-44-28_42/checkpoint/state_60.pt
 
 model:
   _target_: model.diffusion.diffusion_eval.DiffusionEval
